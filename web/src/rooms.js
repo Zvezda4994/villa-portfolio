@@ -105,7 +105,7 @@ export const ROOMS = [
     view: [[-1.351, 0.98, -18.062], [0.35, 0.56, -15.63]], near: 0.3, moment: "pool_moment",
     click: ["card", "card_back"],
     body: ["Open to internships and software roles. Email is the fastest way to reach me.",
-      "<a href='mailto:adityaviveksingh@icloud.com'>adityaviveksingh@icloud.com</a><br><a href='https://www.linkedin.com/in/aditya-singh' target='_blank' rel='noopener'>linkedin.com/in/aditya-singh</a><br><a href='https://github.com/Zvezda4994' target='_blank' rel='noopener'>github.com/Zvezda4994</a>"]},
+      "<a href='mailto:adityaviveksingh@icloud.com'>adityaviveksingh@icloud.com</a><br><a href='https://www.linkedin.com/in/aditya-singh-73433332b' target='_blank' rel='noopener'>linkedin.com/in/aditya-singh-73433332b</a><br><a href='https://github.com/Zvezda4994' target='_blank' rel='noopener'>github.com/Zvezda4994</a>"]},
 ];
 
 // Hotspots: small pulsing dots on things in a room, shown only while the camera is inside

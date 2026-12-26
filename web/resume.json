@@ -8,8 +8,8 @@
       "url": "mailto:adityaviveksingh@icloud.com"
     },
     {
-      "label": "linkedin.com/in/aditya-singh",
-      "url": "https://www.linkedin.com/in/aditya-singh"
+      "label": "linkedin.com/in/aditya-singh-73433332b",
+      "url": "https://www.linkedin.com/in/aditya-singh-73433332b"
     },
     {
       "label": "github.com/Zvezda4994",
@@ -20,8 +20,8 @@
     {
       "school": "Dalhousie University",
       "place": "Halifax, NS",
-      "degree": "Bachelor of Computer Science, Co-op",
-      "dates": "Expected 2027",
+      "degree": "Bachelor of Computer Science",
+      "dates": "Expected December 2027",
       "points": [
         "Sexton Scholar; Dean’s List (Fall 2023, Winter 2024)"
       ]
@@ -30,13 +30,13 @@
   "experience": [
     {
       "org": "NovaXpress Courier Services",
-      "role": "Courier & Internal Tools Developer",
+      "role": "Courier (built the billing tool)",
       "place": "Halifax, NS",
-      "dates": "Dec 2025 – Jun 2026",
+      "dates": "Jan 2026 – Jul 2026",
       "points": [
-        "Built and deployed a Python/Streamlit billing tool that prices CEVA Logistics shipments against the full contract tariff (5 zones × 5 weight brackets, minimum charges, out-of-area, 6 accessorials, wait time, fuel surcharge), cutting per-shipment pricing from ~4 minutes to under 30 seconds and saving ~10 hours/week.",
+        "Built and deployed a Python/Streamlit billing tool that prices CEVA Logistics shipments against the full contract tariff, cutting per-shipment pricing from ~4 minutes to under 30 seconds and saving ~10 hours/week.",
         "Engineered a waybill PDF parser (pdfplumber, pyzbar) using region-cropped text extraction and barcode decoding to auto-fill weight, tracking number, and addresses across multi-page daily batches, with deduplication and low-confidence flagging.",
-        "Added CSV manifest ingestion with geocoded distance estimates (Nominatim, OSRM) and manual override, exporting CEVA’s original manifest with appended charge columns for invoicing 175+ shipments/week."
+        "Added CSV manifest ingestion with geocoded distance estimates (Nominatim, OSRM) and manual override, exporting the original manifest with charges added for invoicing 175+ shipments/week."
       ]
     },
     {
